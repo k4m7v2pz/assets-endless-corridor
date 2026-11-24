@@ -16,5 +16,37 @@ music created on the free plan is subject to the following restrictions:
 This game is open source, but the Suno AI music
 files retain their original licensing terms as specified above.
 
+These tracks are SAMPLE ASSETS, not a required dependency. They exist to
+save you the step of sourcing music: free games packaged and shared
+through cloud drives / community threads can use them as-is.
+
+If you intend to sell or monetize, read this first: paid releases,
+platforms with in-app purchases or revenue share, ads, and tips all fall
+outside the non-commercial grant of Suno's free plan. Either replace these
+assets with suitably licensed music, or obtain a commercial license
+yourself. Neither this engine nor this asset repository takes on that
+responsibility for you.
+
+Assets only cover the audio side. Licenses for characters, names, sprites
+and other third-party IP are outside the scope of this repository and must
+be obtained by the user — "the music is fine" does not mean the whole
+package is fine.
+
 For commercial use or monetization, you must upgrade to a paid Suno plan or
 replace these assets with music that has appropriate licensing.
+
+--------------------------------------------------------------------
+中文说明（同一内容，避免误读）
+--------------------------------------------------------------------
+
+本项目开源，但本目录的 Suno AI 音乐文件保留上方所列的原始授权状态。
+
+这几首是**示例素材**，不是强制依赖。它们的作用是省掉「自己去找音乐」这一步：
+做成免费游戏、打包到网盘分享、在社区里互相试玩，直接拿去用即可。
+
+**如果要拿去卖钱，请先看这一条：** 收费发行、上架带内购或分成的平台、接广告、
+收打赏，都超出 Suno 免费计划的非商用许可范围。想走这条路，请换成授权合适的
+素材，或自行取得商用授权；引擎与素材仓库都不替使用方承担这部分责任。
+
+**素材只解决音频这一块。** 角色形象、名称、贴图等其他第三方 IP 的授权不在本
+仓库范围内，需要使用者自行取得——「音频没问题」不等于整套内容都没问题。
